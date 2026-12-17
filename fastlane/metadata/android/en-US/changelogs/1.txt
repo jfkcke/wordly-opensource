@@ -1,0 +1,4 @@
+Initial release of Wordly v1.0:
+- Pure English offline voice-typing keyboard powered by sherpa-onnx and Silero VAD
+- Support for NVIDIA Parakeet TDT 0.6B v2 INT8 (~663 MB) and Whisper Distil-Large v3.5 INT8 (~986 MB)
+- Instant RAM pre-warming on keyboard open and live Model Lab testing

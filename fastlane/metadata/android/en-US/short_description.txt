@@ -1,0 +1,1 @@
+Offline English voice-typing keyboard powered by Parakeet and Whisper.

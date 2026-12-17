@@ -1,0 +1,11 @@
+Wordly is an open-source, offline English voice-typing keyboard for Android. All speech recognition runs directly on your device in volatile RAM—no audio recordings or transcripts are ever saved or sent to the cloud.
+
+Key Features:
+- Instant RAM Pre-Warming: Loads the active speech model as soon as the keyboard opens so dictation starts without delay.
+- Top English Models Under 1 GB: Choose between NVIDIA Parakeet TDT 0.6B v2 INT8 (~663 MB) for fast daily voice typing and Whisper Distil-Large v3.5 INT8 (~986 MB) for accents and noisy environments.
+- Silero VAD Phrase Segmentation: Automatically detects natural speech pauses up to 15 seconds.
+- On-Device Text Formatting: Rule-based automatic capitalization and optional filler-word cleanup ("um", "uh").
+- Resumable Verified Downloads: Fetches models directly from Hugging Face with commit-SHA pinning and SHA-256 verification, or lets you import local model files offline.
+- Customizable Voice Bar: Monochrome light and dark themes with animated gradient voice bars, tap-to-talk or hold-to-talk modes, and one-tap punctuation keys.
+
+Note: Requires an ARM64-v8a Android 8.0+ device (8 GB+ RAM recommended). Internet access is used solely to download your chosen speech model weights on demand; voice dictation itself is completely offline.

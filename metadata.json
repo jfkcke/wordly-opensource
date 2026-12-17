@@ -1,0 +1,6 @@
+{
+  "name": "Wordly",
+  "description": "Offline English voice-typing keyboard for Android with top benchmark on-device speech models under 1 GB and a live gradient voice bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

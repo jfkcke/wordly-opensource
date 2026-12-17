@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wordly</string>
+    <string name="ime_name">Wordly Voice Keyboard</string>
+    <string name="ime_subtype_english_voice">English Voice</string>
+    <string name="theme_title_lab">Model Lab</string>
+    <string name="download_notification_channel_id">wordly_model_downloads</string>
+    <string name="download_notification_channel_name">Model Downloads</string>
+    <string name="download_notification_channel_desc">Shows progress while downloading offline speech models from Hugging Face.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_cancel">Cancel</string>
+</resources>
