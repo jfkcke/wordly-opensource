@@ -1,22 +1,20 @@
-# Template metadata recipe for submitting to https://gitlab.com/fdroid/fdroiddata
-# Replace YOUR_GITHUB_USERNAME with your GitHub handle before opening a Merge Request.
+# Metadata recipe for submitting to https://gitlab.com/fdroid/fdroiddata
 # Note: Official F-Droid requires compiling sherpa-onnx from source via srclibs and
-# deleting the prebuilt .aar from app/libs/ on the tagged commit; IzzyOnDroid can
-# directly index the signed GitHub Release APK built by .github/workflows/release-apk.yml.
+# deleting the prebuilt .aar from app/libs/ during prebuild on the tagged commit.
 
 Categories:
   - Writing
   - System
 License: Apache-2.0
 AuthorName: Wordly Contributors
-SourceCode: https://github.com/YOUR_GITHUB_USERNAME/wordly
-IssueTracker: https://github.com/YOUR_GITHUB_USERNAME/wordly/issues
-Changelog: https://github.com/YOUR_GITHUB_USERNAME/wordly/releases
+SourceCode: https://github.com/jfkcke/wordly-opensource
+IssueTracker: https://github.com/jfkcke/wordly-opensource/issues
+Changelog: https://github.com/jfkcke/wordly-opensource/releases
 
 AutoName: Wordly
 
 RepoType: git
-Repo: https://github.com/YOUR_GITHUB_USERNAME/wordly.git
+Repo: https://github.com/jfkcke/wordly-opensource.git
 
 Builds:
   - versionName: '1.0'
