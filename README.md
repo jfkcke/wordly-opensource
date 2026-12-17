@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/License-Apache%202.0%20%2F%20MIT-blue?style=flat-square" alt="License" />
 </p>
 
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/featureGraphic.jpg" alt="Wordly Showcase" width="100%" />
+</p>
+
 ---
 
 ## Overview
