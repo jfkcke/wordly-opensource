@@ -1,0 +1,44 @@
+# Template metadata recipe for submitting to https://gitlab.com/fdroid/fdroiddata
+# Replace YOUR_GITHUB_USERNAME with your GitHub handle before opening a Merge Request.
+# Note: Official F-Droid requires compiling sherpa-onnx from source via srclibs and
+# deleting the prebuilt .aar from app/libs/ on the tagged commit; IzzyOnDroid can
+# directly index the signed GitHub Release APK built by .github/workflows/release-apk.yml.
+
+Categories:
+  - Writing
+  - System
+License: Apache-2.0
+AuthorName: Wordly Contributors
+SourceCode: https://github.com/YOUR_GITHUB_USERNAME/wordly
+IssueTracker: https://github.com/YOUR_GITHUB_USERNAME/wordly/issues
+Changelog: https://github.com/YOUR_GITHUB_USERNAME/wordly/releases
+
+AutoName: Wordly
+
+RepoType: git
+Repo: https://github.com/YOUR_GITHUB_USERNAME/wordly.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+    srclibs:
+      - sherpa-onnx@v1.12.21
+    rm:
+      - app/libs/sherpa-onnx-static-link-onnxruntime-1.12.21.aar
+    prebuild:
+      - pushd $$sherpa-onnx$$
+      - ./build-android-arm64-v8a.sh
+      - mkdir -p $$REPO$$/app/src/main/jniLibs/arm64-v8a
+      - cp -v build-android-arm64-v8a/install/lib/*.so $$REPO$$/app/src/main/jniLibs/arm64-v8a/
+      - mkdir -p $$REPO$$/app/src/main/java/com/k2fsa/sherpa/onnx
+      - cp -v sherpa-onnx/kotlin-api/*.kt $$REPO$$/app/src/main/java/com/k2fsa/sherpa/onnx/
+      - popd
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1
